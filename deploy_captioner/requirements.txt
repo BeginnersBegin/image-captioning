@@ -1,0 +1,4 @@
+gradio==5.23.2
+transformers==4.38.2
+numpy<2
+Pillow
